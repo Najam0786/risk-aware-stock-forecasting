@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T04:09:37+00:00",
+  "generated_at": "2026-12-01T11:08:05+00:00",
   "rules": {
     "min_forecasts": 20,
     "coverage_floor_95": 0.9,
@@ -7,48 +7,48 @@
   },
   "tickers": {
     "AAPL": {
-      "n_forecasts": 49,
-      "coverage_95": 0.9591836734693877,
-      "coverage_80": 0.8775510204081632,
-      "coverage_50": 0.3877551020408163,
-      "kupiec_p_95": 0.760931460239462,
-      "qlike_garch": -7.590959428861399,
-      "qlike_rolling_21": -7.385481643752129,
-      "vol_ratio": 0.8957488356324369,
+      "n_forecasts": 50,
+      "coverage_95": 0.96,
+      "coverage_80": 0.88,
+      "coverage_50": 0.38,
+      "kupiec_p_95": 0.7371239627444378,
+      "qlike_garch": -7.5926995942349995,
+      "qlike_rolling_21": -7.388916470045322,
+      "vol_ratio": 0.8948729798027407,
       "status": "ok"
     },
     "JPM": {
-      "n_forecasts": 49,
-      "coverage_95": 0.9387755102040817,
-      "coverage_80": 0.7959183673469388,
-      "coverage_50": 0.4897959183673469,
-      "kupiec_p_95": 0.7272305531149873,
-      "qlike_garch": -7.327325720162756,
-      "qlike_rolling_21": -7.038912832429572,
-      "vol_ratio": 1.0326355210661928,
+      "n_forecasts": 50,
+      "coverage_95": 0.94,
+      "coverage_80": 0.8,
+      "coverage_50": 0.5,
+      "kupiec_p_95": 0.7527784503164777,
+      "qlike_garch": -7.341780397175718,
+      "qlike_rolling_21": -7.054146748873616,
+      "vol_ratio": 1.0181387064974905,
       "status": "ok"
     },
     "MSFT": {
-      "n_forecasts": 49,
-      "coverage_95": 0.9387755102040817,
-      "coverage_80": 0.7551020408163265,
-      "coverage_50": 0.4489795918367347,
-      "kupiec_p_95": 0.7272305531149873,
-      "qlike_garch": -6.99390706255587,
-      "qlike_rolling_21": -6.888090526095841,
-      "vol_ratio": 1.0218543644974243,
+      "n_forecasts": 50,
+      "coverage_95": 0.94,
+      "coverage_80": 0.76,
+      "coverage_50": 0.44,
+      "kupiec_p_95": 0.7527784503164777,
+      "qlike_garch": -7.006457349082423,
+      "qlike_rolling_21": -6.895306956946155,
+      "vol_ratio": 1.01547768072946,
       "status": "ok"
     },
     "SPY": {
-      "n_forecasts": 49,
-      "coverage_95": 0.8979591836734694,
-      "coverage_80": 0.7551020408163265,
-      "coverage_50": 0.40816326530612246,
-      "kupiec_p_95": 0.14019565389964728,
-      "qlike_garch": -7.79360233283297,
-      "qlike_rolling_21": -7.493582441767261,
-      "vol_ratio": 1.1282445778009444,
-      "status": "watch"
+      "n_forecasts": 50,
+      "coverage_95": 0.9,
+      "coverage_80": 0.76,
+      "coverage_50": 0.42,
+      "kupiec_p_95": 0.1506732251079108,
+      "qlike_garch": -7.790762148324523,
+      "qlike_rolling_21": -7.498358694678923,
+      "vol_ratio": 1.098324606177101,
+      "status": "ok"
     }
   }
 }
