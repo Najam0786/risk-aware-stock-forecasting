@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-01T11:07:52+00:00",
-  "last_successful_fetch_at": "2026-12-01T11:07:52+00:00",
+  "checked_at": "2026-12-02T17:45:51+00:00",
+  "last_successful_fetch_at": "2026-12-02T17:45:51+00:00",
   "state": "current",
-  "last_close": "2026-11-30",
-  "expected_last_session": "2026-11-30",
+  "last_close": "2026-12-01",
+  "expected_last_session": "2026-12-01",
   "sessions_behind": 0,
   "new_price_rows": 1,
   "backup_used": false,
@@ -20,7 +20,7 @@
     "vix": {
       "ok": true,
       "source": "yahoo",
-      "last_date": "2026-11-30"
+      "last_date": "2026-12-01"
     },
     "macro": {
       "ok": true
