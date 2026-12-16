@@ -1,21 +1,16 @@
 {
-  "checked_at": "2026-12-15T16:11:02+00:00",
+  "checked_at": "2026-12-16T09:56:42+00:00",
   "last_successful_fetch_at": "2026-12-15T16:11:02+00:00",
-  "state": "current",
+  "state": "fallback",
   "last_close": "2026-12-14",
-  "expected_last_session": "2026-12-14",
-  "sessions_behind": 0,
-  "new_price_rows": 1,
+  "expected_last_session": "2026-12-15",
+  "sessions_behind": 1,
+  "new_price_rows": 0,
   "backup_used": false,
   "components": {
     "prices": {
-      "ok": true,
-      "sources": {
-        "SPY": "yahoo",
-        "AAPL": "yahoo",
-        "MSFT": "yahoo",
-        "JPM": "yahoo"
-      }
+      "ok": false,
+      "sources": {}
     },
     "vix": {
       "ok": true,
@@ -26,5 +21,14 @@
       "ok": true
     }
   },
-  "errors": []
+  "errors": [
+    "SPY via yahoo: non-finite values",
+    "SPY via tiingo: TIINGO_API_KEY is not set",
+    "AAPL via yahoo: non-finite values",
+    "AAPL via tiingo: TIINGO_API_KEY is not set",
+    "MSFT via yahoo: non-finite values",
+    "MSFT via tiingo: TIINGO_API_KEY is not set",
+    "JPM via yahoo: non-finite values",
+    "JPM via tiingo: TIINGO_API_KEY is not set"
+  ]
 }
