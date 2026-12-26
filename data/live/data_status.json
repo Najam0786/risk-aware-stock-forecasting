@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-25T02:43:49+00:00",
-  "last_successful_fetch_at": "2026-12-25T02:43:49+00:00",
-  "state": "current",
+  "checked_at": "2026-12-26T02:33:55+00:00",
+  "last_successful_fetch_at": "2026-12-26T02:33:55+00:00",
+  "state": "delayed",
   "last_close": "2026-12-24",
-  "expected_last_session": "2026-12-24",
-  "sessions_behind": 0,
-  "new_price_rows": 1,
+  "expected_last_session": "2026-12-25",
+  "sessions_behind": 1,
+  "new_price_rows": 0,
   "backup_used": false,
   "components": {
     "prices": {
